@@ -1,0 +1,32 @@
+{
+  "name": "رَسَائِلْ — كتيّب وخلفيات",
+  "short_name": "رَسَائِلْ",
+  "description": "كتيّب النقاب فرض أم فضل، معرض خلفيات إيمانية، وروابط الوصول السريعة إلى منصات المشروع.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#2B4A6C",
+  "background_color": "#0E2A45",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
